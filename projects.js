@@ -16,6 +16,13 @@
 */
 const PROJECTS = [
   {
+    title: "Mowgli",
+    category: "animation", format: "16:9", year: "2027", client: "Original", tools: "Generative AI",
+    description: "Animated feature film based on Rudyard Kipling's The Jungle Book. Worldwide release: summer 2027.",
+    poster: "images/mowgli.jpg",
+    video: "videos/mowgli-trailer.mp4", featured: false, showcase: true
+  },
+  {
     title: "David of Sassoun (test footage)",
     category: "film", format: "16:9", year: "2027", client: "Original", tools: "Generative AI",
     description: "Test footage for an upcoming AI feature film based on the Armenian national epic. Release: 2027.",
