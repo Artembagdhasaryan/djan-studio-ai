@@ -16,6 +16,13 @@
 */
 const PROJECTS = [
   {
+    title: "David of Sassoun (test footage)",
+    category: "film", format: "16:9", year: "2027", client: "Original", tools: "Generative AI",
+    description: "Test footage for an upcoming AI feature film based on the Armenian national epic. Release: 2027.",
+    poster: "images/david-of-sassoun.jpg",
+    video: "videos/david-of-sassoun.mp4", featured: false, showcase: true
+  },
+  {
     title: "JUMP CLUB — Episode 1",
     category: "series", format: "9:16", year: "2026", client: "JUMP CLUB, Los Angeles", tools: "Generative AI",
     description: "Episode 1 of an AI series for JUMP CLUB, Los Angeles, California.",

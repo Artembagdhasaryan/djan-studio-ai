@@ -142,10 +142,19 @@
       if (i < tried.length - 1) { i++; img.src = 'https://i.ytimg.com/vi/' + id + '/' + tried[i] + '.jpg'; }
     });
   }
-  document.querySelectorAll('.yt[data-id], .yt[data-src]').forEach(function (b) {
+  document.querySelectorAll('.yt[data-id], .yt[data-src], .yt[data-video]').forEach(function (b) {
     var img = b.querySelector('img');
     if (img && b.getAttribute('data-id')) ytThumb(img, b.getAttribute('data-id'));
     b.addEventListener('click', function () {
+      if (b.getAttribute('data-video')) {
+        var v = document.createElement('video');
+        v.src = b.getAttribute('data-video');
+        v.controls = true; v.autoplay = true; v.playsInline = true;
+        v.className = 'yt-frame';
+        v.style.objectFit = 'contain'; v.style.background = '#000';
+        b.replaceWith(v); v.play && v.play().catch(function(){});
+        return;
+      }
       var f = document.createElement('iframe');
       f.src = b.getAttribute('data-src') || ('https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-id') + '?autoplay=1&rel=0&playsinline=1');
       f.title = b.getAttribute('aria-label') || 'Video';
